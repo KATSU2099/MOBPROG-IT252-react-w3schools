@@ -1,11 +1,20 @@
+import FunctionComponent from "./components/FunctionComponent";
+import ClassComponent from "./components/ClassComponent";
+import Props from "./components/Props";
+import DestructuringProps from "./components/DestructuringProps";
+
 function App() {
   return (
-<div className="App">
-<h1>Hello World! MOBPROG HAPPY BIRTHDAY</h1>
-<h2> Adore Sander L. Lapira - IT 252</h2>
-<h3>Happy 2026 SoCITFest!!!</h3>
-<h4>Have a good long weekend!</h4>
-</div>
+    <div>
+      <FunctionComponent />
+      <ClassComponent />
+      <Props message="I want a laborgenie hurancan" />
+      <DestructuringProps
+        message="I want a laborgenie hurancan"
+        author="Your Name"
+      />
+    </div>
   );
 }
+
 export default App;
