@@ -1,11 +1,22 @@
-function App() {
+import UseStateDemo from "./components/UseStateDemo";
+import UseEffectDemo from "./components/UseEffectDemo";
+import UseContextDemo from "./components/UseContextDemo";
+import UseRefDemo from "./components/UseRefDemo";
+import UseReducerDemo from "./components/UseReducerDemo";
+import UseCallbackDemo from "./components/UseCallbackDemo";
+import UseMemoDemo from "./components/UseMemoDemo";
+
+export default function App() {
   return (
-<div className="App">
-<h1>Hello World! MOBPROG HAPPY BIRTHDAY</h1>
-<h2> Adore Sander L. Lapira - IT 252</h2>
-<h3>Happy 2026 SoCITFest!!!</h3>
-<h4>Have a good long weekend!</h4>
-</div>
+    <div>
+      <h1>React Hooks</h1>
+      <UseStateDemo />
+      <UseEffectDemo />
+      <UseContextDemo />
+      <UseRefDemo />
+      <UseReducerDemo />
+      <UseCallbackDemo />
+      <UseMemoDemo />
+    </div>
   );
 }
-export default App;
