@@ -1,1 +1,25 @@
-/* styles/variables.scss */
+// Sass variables for my personal profile site
+$primary: #1e3a8a;
+$primary-dark: #172554;
+$accent: #f59e0b;
+$bg-light: #f8fafc;
+$bg-dark: #0f172a;
+$text-light: #1e293b;
+$text-dark: #e2e8f0;
+$font-main: 'Segoe UI', Arial, sans-serif;
+$radius: 8px;
+$mobile-breakpoint: 768px;
+
+// Expose them to regular CSS as custom properties
+:root {
+  --primary: #{$primary};
+  --primary-dark: #{$primary-dark};
+  --accent: #{$accent};
+  --bg: #{$bg-light};
+  --text: #{$text-light};
+}
+
+[data-theme='dark'] {
+  --bg: #{$bg-dark};
+  --text: #{$text-dark};
+}
