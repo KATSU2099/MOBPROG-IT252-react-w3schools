@@ -1,0 +1,1 @@
+/* hoc/withLogger.jsx */
