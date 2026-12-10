@@ -5,6 +5,11 @@ import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+import { HashRouter } from 'react-router-dom'
+
+// ...inside render(), around your app:
+<HashRouter>
+  <App />
+</HashRouter>
   </StrictMode>,
 )
