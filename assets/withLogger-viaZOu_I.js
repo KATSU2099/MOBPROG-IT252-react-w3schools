@@ -1,0 +1,1 @@
+import{a as e,o as t,r as n}from"./index-DOQQjAMy.js";var r=t(e(),1),i=n(),a=(e,t)=>{let n=t||e.displayName||e.name||`Component`,a=t=>((0,r.useEffect)(()=>(console.log(`[${n}] mounted`),()=>console.log(`[${n}] unmounted`)),[]),(0,i.jsx)(e,{...t}));return a.displayName=`withLogger(${n})`,a};export{a as t};
