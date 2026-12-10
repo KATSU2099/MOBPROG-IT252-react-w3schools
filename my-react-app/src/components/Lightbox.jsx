@@ -24,11 +24,13 @@ const Lightbox = ({ image, position, total, onClose, onNext, onPrev }) => {
 
   return createPortal(
     <div className="lightbox" role="dialog" aria-modal="true" aria-label={image.title} onClick={onClose}>
-      <figure className="lightbox__content" onClick={(event) => event.stopPropagation()}>
-        <img src={image.full} alt={image.alt} />
-        <figcaption>
-          {image.title} ({position} of {total})
-        </figcaption>
+      <div className="lightbox__content" onClick={(event) => event.stopPropagation()}>
+        <figure style={{ margin: 0 }}>
+          <img src={image.full} alt={image.alt} />
+          <figcaption>
+            {image.title} ({position} of {total})
+          </figcaption>
+        </figure>
         <div className="lightbox__controls">
           <button type="button" className="btn btn--ghost" onClick={onPrev}>
             Previous
@@ -40,7 +42,7 @@ const Lightbox = ({ image, position, total, onClose, onNext, onPrev }) => {
             Next
           </button>
         </div>
-      </figure>
+      </div>
     </div>,
     document.body,
   )

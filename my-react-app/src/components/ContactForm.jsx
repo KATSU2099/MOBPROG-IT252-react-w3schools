@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import FormField from './FormField.jsx'
 
 const initialForm = {
@@ -21,10 +21,6 @@ const interestOptions = ['Web development', 'Mobile apps', 'Databases', 'Cloud c
 const ContactForm = () => {
   const [form, setForm] = useState(initialForm)
   const nameRef = useRef(null)
-
-  useEffect(() => {
-    nameRef.current?.focus()
-  }, [])
 
   const handleChange = (event) => {
     const { name, value } = event.target
@@ -64,6 +60,7 @@ const ContactForm = () => {
         name="name"
         label="Your name"
         type="text"
+        autoComplete="name"
         value={form.name}
         onChange={handleChange}
         required
@@ -73,6 +70,7 @@ const ContactForm = () => {
         name="email"
         label="Email"
         type="email"
+        autoComplete="email"
         value={form.email}
         onChange={handleChange}
         required
