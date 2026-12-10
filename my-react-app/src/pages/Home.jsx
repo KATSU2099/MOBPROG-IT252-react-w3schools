@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react';
-import { ThemeProvider, useTheme } from './context/ThemeContext';
-import ProjectCard from './components/ProjectCard';
-import LegacyBadge from './components/LegacyBadge';
-import './styles/global.css';
-import './styles/variables.scss';
+import { ThemeProvider, useTheme } from '../context/ThemeContext';
+import ProjectCard from '../components/ProjectCard';
+import LegacyBadge from '../components/LegacyBadge';
+import '../styles/global.css';
+import '../styles/variables.scss';
 
 const PROFILE = {
   name: 'Adore Sander L. Lapira',
